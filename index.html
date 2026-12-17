@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sitara Grand Restaurant | Terdal, Karnataka</title>
+    <meta name="description" content="Sitara Grand Restaurant in Allamaprabhu Nagara, Terdal, Karnataka. Rated 4.6/5, open daily 7:00 AM – 10:00 PM. Call 090197 39350 or get directions.">
+    <meta property="og:title" content="Sitara Grand Restaurant — Terdal, Karnataka">
+    <meta property="og:description" content="4.6/5 rated dining in Terdal • Open daily 7:00 AM – 10:00 PM • Tap for directions, call &amp; Instagram.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --bg-obsidian: #080706;
+            --bg-elevated: #120f0b;
+            --surface: rgba(255, 247, 230, 0.035);
+            --surface-hover: rgba(255, 247, 230, 0.07);
+            --border: rgba(218, 173, 86, 0.24);
+            --border-strong: rgba(244, 210, 138, 0.55);
+            --gold: #d8ab52;
+            --gold-bright: #f5d48c;
+            --cream: #fcf8f0;
+            --muted: #b9ae9b;
+            --transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-obsidian);
+            color: var(--cream);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            line-height: 1.65;
+            overflow-x: hidden;
+            padding-bottom: 84px;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background:
+                radial-gradient(circle at 15% 10%, rgba(216, 171, 82, 0.14), transparent 42%),
+                radial-gradient(circle at 88% 20%, rgba(180, 95, 32, 0.12), transparent 45%),
+                radial-gradient(circle at 50% 95%, rgba(216, 171, 82, 0.09), transparent 48%);
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .topbar-wrap {
+            position: sticky;
+            top: 14px;
+            z-index: 120;
+            padding: 0 16px;
+        }
+
+        nav {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 12px 22px;
+            background: rgba(11, 9, 7, 0.84);
+            backdrop-filter: blur(18px);
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        .brand {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.38rem;
+            font-weight: 700;
+            letter-spacing: 0.4px;
+            color: var(--gold-bright);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .brand i {
+            color: var(--gold);
+            font-size: 0.95rem;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 22px;
+        }
+
+        .nav-links a {
+            color: var(--muted);
+            text-decoration: none;
+            font-size: 0.88rem;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--gold-bright);
+        }
+
+        .nav-cta {
+            background: rgba(216, 171, 82, 0.14);
+            border: 1px solid var(--border);
+            color: var(--gold-bright);
+            padding: 8px 16px;
+            border-radius: 999px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: var(--transition);
+            white-space: nowrap;
+        }
+
+        .nav-cta:hover {
+            background: var(--gold);
+            color: #151008;
+        }
+
+        .container {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 18px 18px 40px;
+        }
+
+        /* Hero */
+        .hero {
+            text-align: center;
+            padding: 64px 12px 48px;
+            border-bottom: 1px solid rgba(218, 173, 86, 0.12);
+        }
+
+        .rating-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 18px;
+            border-radius: 999px;
+            background: rgba(216, 171, 82, 0.12);
+            border: 1px solid var(--border);
+            color: var(--gold-bright);
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.4px;
+            margin-bottom: 22px;
+        }
+
+        .hero h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(3rem, 7.5vw, 5.1rem);
+            font-weight: 700;
+            line-height: 1.02;
+            letter-spacing: 0.4px;
+            margin-bottom: 16px;
+        }
+
+        .hero h1 span {
+            background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-sub {
+            max-width: 640px;
+            margin: 0 auto 30px;
+            color: var(--muted);
+            font-size: 1.05rem;
+        }
+
+        .hero-sub strong {
+            color: var(--cream);
+        }
+
+        .btn-group {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            padding: 13px 24px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+            color: #141009;
+            box-shadow: 0 10px 26px rgba(216, 171, 82, 0.28);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 14px 32px rgba(216, 171, 82, 0.4);
+        }
+
+        .btn-secondary {
+            background: var(--surface);
+            color: var(--cream);
+            border: 1px solid var(--border);
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--border-strong);
+            background: var(--surface-hover);
+            transform: translateY(-2px);
+        }
+
+        /* Quick Strip */
+        .quick-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
+            gap: 16px;
+            margin: 36px 0 64px;
+        }
+
+        .quick-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 22px;
+            transition: var(--transition);
+        }
+
+        .quick-card:hover {
+            border-color: var(--border-strong);
+            background: var(--surface-hover);
+        }
+
+        .quick-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 10px;
+        }
+
+        .quick-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--gold);
+        }
+
+        .quick-card i {
+            color: var(--gold-bright);
+        }
+
+        .quick-value {
+            color: var(--cream);
+            font-size: 0.96rem;
+            font-weight: 600;
+        }
+
+        .quick-value a {
+            color: var(--cream);
+            text-decoration: none;
+        }
+
+        .quick-value a:hover {
+            color: var(--gold-bright);
+        }
+
+        .mini-btn {
+            margin-top: 12px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            color: var(--gold-bright);
+            padding: 6px 12px;
+            border-radius: 999px;
+            font-size: 0.76rem;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: var(--transition);
+        }
+
+        .mini-btn:hover {
+            background: rgba(216, 171, 82, 0.16);
+        }
+
+        /* Section Header */
+        .section-head {
+            text-align: center;
+            margin-bottom: 28px;
+        }
+
+        .section-head .eyebrow {
+            display: block;
+            color: var(--gold);
+            font-size: 0.76rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 6px;
+        }
+
+        .section-head h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(2.1rem, 4.5vw, 3rem);
+            font-weight: 700;
+        }
+
+        .section-head p {
+            color: var(--muted);
+            max-width: 560px;
+            margin: 6px auto 0;
+            font-size: 0.95rem;
+        }
+
+        /* Menu Showcase */
+        .filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+            margin-bottom: 24px;
+        }
+
+        .filter-btn {
+            background: var(--surface);
+            color: var(--muted);
+            border: 1px solid var(--border);
+            padding: 8px 18px;
+            border-radius: 999px;
+            font-size: 0.84rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .filter-btn.active,
+        .filter-btn:hover {
+            background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+            color: #141009;
+            border-color: transparent;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+            gap: 16px;
+            margin-bottom: 64px;
+        }
+
+        .dish-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 22px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: var(--transition);
+        }
+
+        .dish-card:hover {
+            transform: translateY(-3px);
+            border-color: var(--border-strong);
+            background: var(--surface-hover);
+        }
+
+        .dish-tag {
+            display: inline-block;
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.9px;
+            color: var(--gold-bright);
+            background: rgba(216, 171, 82, 0.12);
+            padding: 4px 10px;
+            border-radius: 999px;
+            margin-bottom: 10px;
+            width: fit-content;
+        }
+
+        .dish-card h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            color: var(--cream);
+            margin-bottom: 6px;
+        }
+
+        .dish-card p {
+            color: var(--muted);
+            font-size: 0.9rem;
+        }
+
+        /* Map & Location Card */
+        .location-box {
+            background: linear-gradient(145deg, rgba(216, 171, 82, 0.1), rgba(18, 15, 11, 0.95));
+            border: 1px solid var(--border);
+            border-radius: 26px;
+            padding: 36px 24px;
+            text-align: center;
+        }
+
+        .location-box h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(2rem, 4.5vw, 2.9rem);
+            margin-bottom: 8px;
+        }
+
+        .address-line {
+            max-width: 620px;
+            margin: 0 auto 24px;
+            color: var(--cream);
+            font-size: 0.98rem;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 52px;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            color: var(--muted);
+            font-size: 0.85rem;
+        }
+
+        footer span {
+            color: var(--gold-bright);
+            font-weight: 600;
+        }
+
+        /* Sticky Mobile Action Bar */
+        .mobile-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            z-index: 130;
+            background: rgba(10, 8, 6, 0.92);
+            backdrop-filter: blur(16px);
+            border-top: 1px solid var(--border);
+            padding: 10px 14px;
+            gap: 10px;
+        }
+
+        .mobile-bar a {
+            flex: 1;
+            text-align: center;
+            padding: 11px 8px;
+            border-radius: 999px;
+            font-size: 0.84rem;
+            font-weight: 700;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+
+        .m-call {
+            background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+            color: #141009;
+        }
+
+        .m-map {
+            background: var(--surface-hover);
+            color: var(--cream);
+            border: 1px solid var(--border);
+        }
+
+        .m-ig {
+            background: var(--surface-hover);
+            color: var(--gold-bright);
+            border: 1px solid var(--border);
+        }
+
+        .toast {
+            position: fixed;
+            bottom: 84px;
+            right: 20px;
+            background: #141009;
+            color: var(--cream);
+            border: 1px solid var(--gold);
+            padding: 11px 16px;
+            border-radius: 12px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            box-shadow: 0 14px 30px rgba(0, 0, 0, 0.55);
+            opacity: 0;
+            transform: translateY(10px);
+            transition: var(--transition);
+            pointer-events: none;
+            z-index: 200;
+        }
+
+        .toast.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media (max-width: 720px) {
+            .nav-links { display: none; }
+            .mobile-bar { display: flex; }
+            .hero { padding-top: 44px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="topbar-wrap">
+        <nav>
+            <a href="#" class="brand"><i class="fa-solid fa-star"></i> Sitara Grand</a>
+            <div class="nav-links">
+                <a href="#details">Details</a>
+                <a href="#menu">Menu Highlights</a>
+                <a href="#location">Location</a>
+            </div>
+            <a href="tel:+919019739350" class="nav-cta"><i class="fa-solid fa-phone"></i> Call Now</a>
+        </nav>
+    </div>
+
+    <div class="container">
+        <header class="hero">
+            <div class="rating-badge">
+                <i class="fa-solid fa-star"></i> 4.6 Rating (41 Reviews) • Open 7:00 AM – 10:00 PM Daily
+            </div>
+            <h1>Sitara <span>Grand</span> Restaurant</h1>
+            <p class="hero-sub">
+                Your everyday stop in <strong>Allamaprabhu Nagara, Terdal</strong> for warm hospitality, hearty meals, and relaxed dining from morning through night.
+            </p>
+            <div class="btn-group">
+                <a href="tel:+919019739350" class="btn btn-primary">
+                    <i class="fa-solid fa-phone"></i> Call 090197 39350
+                </a>
+                <a href="https://maps.app.goo.gl/U6yhmN3T2sgTAi696" target="_blank" rel="noopener" class="btn btn-secondary">
+                    <i class="fa-solid fa-location-dot"></i> Google Maps
+                </a>
+                <a href="https://www.instagram.com/sitara_grand_restaurant/" target="_blank" rel="noopener" class="btn btn-secondary">
+                    <i class="fa-brands fa-instagram"></i> @sitara_grand_restaurant
+                </a>
+                <button type="button" class="btn btn-secondary" id="sharePageBtn">
+                    <i class="fa-solid fa-share-nodes"></i> Share Link
+                </button>
+            </div>
+        </header>
+
+        <section id="details" class="quick-grid">
+            <div class="quick-card">
+                <div class="quick-top">
+                    <span class="quick-label">Hours</span>
+                    <i class="fa-regular fa-clock"></i>
+                </div>
+                <div class="quick-value">Mon – Sun: 7:00 AM – 10:00 PM</div>
+            </div>
+
+            <div class="quick-card">
+                <div class="quick-top">
+                    <span class="quick-label">Phone</span>
+                    <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="quick-value"><a href="tel:+919019739350">090197 39350</a></div>
+                <button type="button" class="mini-btn" id="copyPhoneBtn">
+                    <i class="fa-regular fa-copy"></i> Copy Number
+                </button>
+            </div>
+
+            <div class="quick-card">
+                <div class="quick-top">
+                    <span class="quick-label">Address</span>
+                    <i class="fa-solid fa-map-pin"></i>
+                </div>
+                <div class="quick-value">Shop No 25, near Aras Bar and Restaurant, Allamaprabhu Nagara, Terdal, Karnataka 587315</div>
+                <button type="button" class="mini-btn" id="copyAddressBtn">
+                    <i class="fa-regular fa-copy"></i> Copy Address
+                </button>
+            </div>
+
+            <div class="quick-card">
+                <div class="quick-top">
+                    <span class="quick-label">Social</span>
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+                <div class="quick-value">
+                    <a href="https://www.instagram.com/sitara_grand_restaurant/" target="_blank" rel="noopener">@sitara_grand_restaurant</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu">
+            <div class="section-head">
+                <span class="eyebrow">Dining Showcase</span>
+                <h2>Menu Highlights</h2>
+                <p>Sample dining categories ready for your exact dishes &amp; prices anytime.</p>
+            </div>
+
+            <div class="filter-bar">
+                <button type="button" class="filter-btn active" data-cat="all">All</button>
+                <button type="button" class="filter-btn" data-cat="breakfast">Morning &amp; Tiffin</button>
+                <button type="button" class="filter-btn" data-cat="mains">Meals &amp; Mains</button>
+                <button type="button" class="filter-btn" data-cat="specials">House Specials</button>
+            </div>
+
+            <div class="menu-grid" id="menuGrid">
+                <div class="dish-card" data-cat="breakfast">
+                    <span class="dish-tag">Morning &amp; Tiffin</span>
+                    <h3>Early Morning Breakfast</h3>
+                    <p>Freshly prepared morning dishes served right from opening at 7:00 AM for commuters, families, and early risers.</p>
+                </div>
+                <div class="dish-card" data-cat="mains">
+                    <span class="dish-tag">Meals &amp; Mains</span>
+                    <h3>Lunch &amp; Dinner Plates</h3>
+                    <p>Filling main courses and savory combinations crafted for casual meetups, daily lunches, and evening meals.</p>
+                </div>
+                <div class="dish-card" data-cat="specials">
+                    <span class="dish-tag">House Specials</span>
+                    <h3>Chef &amp; Daily Specials</h3>
+                    <p>Check <strong>@sitara_grand_restaurant</strong> or call ahead for today's fresh specials and table availability.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="location" class="location-box">
+            <span class="eyebrow" style="color: var(--gold); font-size: 0.76rem; font-weight: 800; letter-spacing: 2px; text-transform: uppercase;">Find Us in Terdal</span>
+            <h2>Sitara Grand Restaurant</h2>
+            <p class="address-line">
+                Shop No 25, near Aras Bar and Restaurant, Allamaprabhu Nagara, Terdal, Karnataka 587315 • Open Daily 7:00 AM – 10:00 PM
+            </p>
+            <div class="btn-group">
+                <a href="https://maps.app.goo.gl/U6yhmN3T2sgTAi696" target="_blank" rel="noopener" class="btn btn-primary">
+                    <i class="fa-solid fa-diamond-turn-right"></i> Open Google Maps
+                </a>
+                <a href="https://www.instagram.com/sitara_grand_restaurant/" target="_blank" rel="noopener" class="btn btn-secondary">
+                    <i class="fa-brands fa-instagram"></i> Visit Instagram
+                </a>
+            </div>
+        </section>
+
+        <footer>
+            <p><span>Sitara Grand Restaurant</span> • Allamaprabhu Nagara, Terdal, Karnataka 587315 • <span>090197 39350</span></p>
+        </footer>
+    </div>
+
+    <div class="mobile-bar">
+        <a href="tel:+919019739350" class="m-call"><i class="fa-solid fa-phone"></i> Call</a>
+        <a href="https://maps.app.goo.gl/U6yhmN3T2sgTAi696" target="_blank" rel="noopener" class="m-map"><i class="fa-solid fa-location-dot"></i> Maps</a>
+        <a href="https://www.instagram.com/sitara_grand_restaurant/" target="_blank" rel="noopener" class="m-ig"><i class="fa-brands fa-instagram"></i> Insta</a>
+    </div>
+
+    <div class="toast" id="toast">Copied!</div>
+
+    <script>
+        const toast = document.getElementById('toast');
+        function showToast(msg) {
+            toast.textContent = msg;
+            toast.classList.add('show');
+            setTimeout(() => toast.classList.remove('show'), 2200);
+        }
+
+        async function copyText(text, label) {
+            try {
+                await navigator.clipboard.writeText(text);
+                showToast(label + ' copied!');
+            } catch {
+                showToast('Could not copy automatically.');
+            }
+        }
+
+        document.getElementById('copyPhoneBtn').addEventListener('click', () => {
+            copyText('09019739350', 'Phone number');
+        });
+
+        document.getElementById('copyAddressBtn').addEventListener('click', () => {
+            copyText('Sitara Grand Restaurant, Shop No 25, near Aras Bar and Restaurant, Allamaprabhu Nagara, Terdal, Karnataka 587315', 'Address');
+        });
+
+        document.getElementById('sharePageBtn').addEventListener('click', async () => {
+            const shareData = {
+                title: 'Sitara Grand Restaurant',
+                text: 'Check out Sitara Grand Restaurant in Terdal, Karnataka — Open 7 AM to 10 PM.',
+                url: window.location.href
+            };
+            if (navigator.share) {
+                try {
+                    await navigator.share(shareData);
+                    return;
+                } catch {}
+            }
+            copyText(window.location.href, 'Website link');
+        });
+
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const dishCards = document.querySelectorAll('.dish-card');
+
+        filterBtns.forEach((btn) => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach((b) => b.classList.remove('active'));
+                btn.classList.add('active');
+                const cat = btn.dataset.cat;
+                dishCards.forEach((card) => {
+                    card.style.display = (cat === 'all' || card.dataset.cat === cat) ? 'flex' : 'none';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
